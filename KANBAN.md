@@ -2,11 +2,6 @@
 
 > Computer Repair and Service Management System
 
-![Status](https://img.shields.io/badge/Status-Planning-blue)
-![Epics](https://img.shields.io/badge/Epics-5-purple)
-![Features](https://img.shields.io/badge/Features-11-blue)
-![User Stories](https://img.shields.io/badge/User_Stories-33-orange)
-![Development Progress](https://img.shields.io/badge/Development-0%25-lightgrey)
 
 ## 📋 Project Information
 
